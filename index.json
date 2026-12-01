@@ -2383,6 +2383,36 @@
           "required": true
         }
       ]
+    },
+    {
+      "name": "blacktape-visual",
+      "version": "0.1.0",
+      "description": "Blacktape RL character training and Bevy visual capture verifier.",
+      "author": "adevcorn",
+      "homepage": "https://github.com/adevcorn/basalt",
+      "tags": [
+        "blacktape",
+        "visual-verifier",
+        "mujoco",
+        "bevy",
+        "rl"
+      ],
+      "capabilities": [
+        "visual-verifier:blacktape@v1"
+      ],
+      "hook_flags": 131072,
+      "file_globs": [
+        "**/*.rs",
+        "**/*.py"
+      ],
+      "activates_on": [
+        "crates/client/src/visual_capture.rs",
+        "SPEC.md"
+      ],
+      "download_url": "https://raw.githubusercontent.com/adevcorn/basalt-registry/main/artifacts/blacktape-visual/blacktape-visual.wasm",
+      "kind": "provider",
+      "target": "wasm32-wasip1",
+      "sha256": "67d39a45dd19272a2e13c0a571bcaeeeb2c31ddeb4a06d6696adc6bb8800425b"
     }
   ]
 }
